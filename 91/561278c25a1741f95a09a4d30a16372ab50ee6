@@ -1,0 +1,19 @@
+src/stelline/client.rs
+  s_fe22c380fc89ba::t_ccfb14942bb0bb 645
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "91561278c25a1741f95a09a4d30a16372ab50ee6",
+  "prompts": {},
+  "sessions": {
+    "s_fe22c380fc89ba": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a3216611-b548-46b5-9af7-466719933aa2",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Tom Pusateri <pusateri@bangj.com>"
+    }
+  }
+}
